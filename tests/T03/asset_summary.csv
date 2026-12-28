@@ -1,0 +1,4 @@
+asset,total_alerts,likely_false_positive,investigate,priority_investigation
+LAB-01,8,0,5,3
+LAB-02,10,2,4,4
+LAB-03,6,0,3,3

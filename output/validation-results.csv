@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 accepted, 0 rejected",records=24 accepted=24 rejected=0 | likely_false_positive=2 | investigate=12 | priority_investigation=10,PASS,evidence/T01.log
+T02,Missing or empty input,Synthetic row with blank decision is rejected,records=25 accepted=24 rejected=1 | likely_false_positive=2 | investigate=12 | priority_investigation=10 | REJECTED EVENT-9002: missing decision,PASS,evidence/T02.log
+T03,Constraint violation,Synthetic row with asset not in Task 1 baseline is rejected,records=25 accepted=24 rejected=1 | likely_false_positive=2 | investigate=12 | priority_investigation=10 | REJECTED EVENT-9003: unknown asset LAB-99,PASS,evidence/T03.log
